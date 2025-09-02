@@ -18,6 +18,10 @@ A motion-activated doorbell system using ESP32, PIR sensor, and a buzzer. When s
 Check out the working demo on Instagram:
 👉 [Watch the Reel](https://www.instagram.com/reel/DNTA2ZmP2zg/?igsh=am1yY2Q5dzM4Zncw)
 
+---
+
+## Circuit Diagram
+![Motion Doorbell Circuit](./motion_doorbell_cicuit_diagram.png)
 
 
 
